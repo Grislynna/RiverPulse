@@ -4,9 +4,9 @@ Frontend repo for River Pulse. It runs on a cloudflare database and backend
 Databasen är https://river-pulse-data-fetcher.philip-strassenbergen.workers.dev/data under Cloudflare
 
 ## Steps for basic process to relase changes in frontend:
-- Open VSCode, go to source ctrl
+- Open VSCode, go to Explorer tab choose Folder and then go to source ctrl
 - Sync or fetch and pull
-- decide what to do in linegraph.js or index.html
+- decide what to do in linegraph.js or index.html or wherever
 - Ctrl S
 - Back to src ctrl
 - Stage/add the changes I want to add (if not all)
